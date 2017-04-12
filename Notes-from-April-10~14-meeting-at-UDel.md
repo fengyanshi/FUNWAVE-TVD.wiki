@@ -7,4 +7,5 @@
 - [ ] Start the skeleton for FUNWAVE testbed report/publication.
 - [ ] Expand the FRF-LiDAR-FUNWAVE runup work. 
 - [ ] Discuss vessel-induced ship wave runup.
+- [ ] Discussion on FUNWAVE Wiki. Need a plan of what needs to be included in it (e.g., general description, test cases with individual description -- see if Jupyter Notebook self-paced tutorials can work here!)
 
