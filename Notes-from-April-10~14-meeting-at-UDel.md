@@ -8,4 +8,4 @@
 - [ ] Expand the FRF-LiDAR-FUNWAVE runup work. 
 - [ ] Discuss vessel-induced ship wave runup.
 - [ ] Discussion on FUNWAVE Wiki. Need a plan of what needs to be included in it (e.g., general description, test cases with individual description -- see if Jupyter Notebook self-paced tutorials can work here!)
-
+- [ ] Repeat a long wave tank simulation with higher frequency resolution (larger number of frequency bins), in order to resolve the lower frequency domain better. Plot first/second/third harmonics. 
